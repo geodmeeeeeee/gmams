@@ -1,2 +1,0 @@
-# gmams
-games
